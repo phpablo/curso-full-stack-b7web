@@ -1,0 +1,23 @@
+# Workspace do VS Code (configuração pessoal do editor)
+*.code-workspace
+
+# Dependências
+node_modules/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Arquivos de SO
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
