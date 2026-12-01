@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="container">
+    <!-- Card 1: campo para adicionar uma nova tarefa -->
+    <section class="card">
+      <h1>Lista de Tarefas</h1>
+      <form id="task-form">
+        <input type="text" id="task-input" placeholder="Digite uma nova tarefa" aria-label="Nova tarefa" autocomplete="off">
+        <button type="submit" class="btn">Adicionar</button>
+      </form>
+    </section>
+
+    <!-- Card 2: lista de tarefas (preenchida pelo javascript) -->
+    <section class="card">
+      <ul id="task-list"></ul>
+    </section>
+  </main>
+</body>
+
+</html>
